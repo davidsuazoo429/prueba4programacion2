@@ -10,7 +10,7 @@ package prueba4programacion2;
  * @author David Suazo Palao
  */
 public enum EstadoPedido {
-    PENDIENTE("Pedido registrado, esperando procesamiento", false, 1),
+    PENDIENTE("Pedido regitrado, esperando procesamiento", false, 1),
     PROCESANDO("Pedido siendo preparado", false, 2),
     ENVIADO("Pedido camino al cliente", false, 3),
     ENTREGADO("Pedido entregado al cliente", true, 0),
